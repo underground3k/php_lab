@@ -1,0 +1,5 @@
+admin admin123 administratorius
+kontrolierius kontrol123 kontrolierius
+jonas jonas123 vartotojas, gali skelbti
+ona ona123 vartotojas, gali skelbti
+rasa rasa123 vartotojas, negali skelbti
