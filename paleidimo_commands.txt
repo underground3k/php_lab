@@ -1,0 +1,9 @@
+cd /var/www/html
+sudo git clone https://github.com/underground3k/php_lab.git
+sudo chown -R $USER php_lab
+cd php_lab
+sudo mysql --default-character-set=utf8mb4 < sql/duomenu_baze.sql
+sudo mysql -e "ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'Stud_1234';"
+sed -i "s/define('DB_PASS', '')/define('DB_PASS', 'Stud_1234')/" config.php
+sudo a2dissite cassl
+sudo systemctl restart apache2
